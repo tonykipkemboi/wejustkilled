@@ -313,3 +313,5 @@
 2125898422926680565|Thinking Out Loud|Two Prune
 2126307770916053043|Agentic AI|Shipper
 2126378629995405314|Model Aggregators;Higgsfield;Perplexity|mindHub
+2126656822278844744|Scrolling for Content Ideas|MCP Ads
+2126882704549650516|Traditional Ad Creation|Figcel
