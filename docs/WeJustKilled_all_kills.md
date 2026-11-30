@@ -6,8 +6,8 @@
 - **Data source:** the X API full-archive search (`search_posts_all`), via the X connector. Every record below is a real post and every metric was returned by the API. Nothing was invented or estimated.
 - **Collected:** 2026-11-04. Metrics are a snapshot from collection time (v1 posts were captured earlier the same day).
 - **Date range searched:** 2023-01-01 to 2026-11-04 (UTC). 2022 was not searched because 2023 had no genuine cases.
-- **Date range found:** 2024-03-04 to 2026-11-29
-- **Totals:** 407 kill claims after verification, 384 distinct victims, 352 distinct killers (accounts).
+- **Date range found:** 2024-03-04 to 2026-11-30
+- **Totals:** 410 kill claims after verification, 386 distinct victims, 354 distinct killers (accounts).
 
 ## Curation rules
 - **Kept:** first-person or product-account claims ("we/I just killed X", "today we killed X") made while launching or promoting the author's own product or feature. X can be a product, a category, a workflow or a habit.
@@ -24,16 +24,16 @@
 - **Victim and killer labels** are the curator's short labels taken from the post text. The killer is the named product, and is blank when the post doesn't name one.
 
 ## Verification
-- **When:** 2026-11-29T05:55:00-05:00 (America/New_York).
+- **When:** 2026-11-30T06:00:00-05:00 (America/New_York).
 - **Method:** Each uncertain case (inferred or blank killer, ambiguous victim, satire or meta, unclear product) was re-fetched by id, with its reply thread (conversation_id search), the author's own follow-ups, quoted posts, author bio and linked-page metadata. Duplicates were collapsed to the earliest post. Every other case names its product in the post text.
-- **Scope:** 221 cases got the deep review (every case with an inferred or blank killer, an ambiguous victim, a satirical or meta tone, or an unclear product, plus the duplicate checks). The other 202 name their own product and victim in the post text and were re-fetched live.
+- **Scope:** 222 cases got the deep review (every case with an inferred or blank killer, an ambiguous victim, a satirical or meta tone, or an unclear product, plus the duplicate checks). The other 204 name their own product and victim in the post text and were re-fetched live.
 - **Status meanings:**
   - confirmed: the stored values are supported by the evidence
   - corrected: the killer was filled in or changed from the evidence
   - unverified: kept, but the killer is still unclear and left blank
   - removed: not a genuine first-party kill, or a duplicate
-- **Counts:** 290 confirmed · 101 corrected · 16 unverified · 16 removed. That takes the total from 405 to 407.
-- **Confidence of kept cases:** {'high': 341, 'medium': 53, 'low': 13}.
+- **Counts:** 293 confirmed · 101 corrected · 16 unverified · 16 removed. That takes the total from 407 to 410.
+- **Confidence of kept cases:** {'high': 343, 'medium': 54, 'low': 13}.
 
 ### Removed cases
 
@@ -234,7 +234,7 @@
 | 2026-08 | 37 |
 | 2026-09 | 38 |
 | 2026-10 | 71 |
-| 2026-11 | 129 |
+| 2026-11 | 132 |
 
 Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2) and 2024-11 (1).
 
@@ -245,12 +245,12 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 | 1 | Higgsfield | 17 |
 | 2 | Lovable | 8 |
 | 3 | Notion | 6 |
-| 4 | AI Slop | 5 |
-| 5 | LinkedIn Sales Navigator | 5 |
-| 6 | Clay | 5 |
-| 7 | Apollo | 5 |
-| 8 | Grok Bot | 5 |
-| 9 | Agentic AI | 5 |
+| 4 | Agentic AI | 6 |
+| 5 | AI Slop | 5 |
+| 6 | LinkedIn Sales Navigator | 5 |
+| 7 | Clay | 5 |
+| 8 | Apollo | 5 |
+| 9 | Grok Bot | 5 |
 | 10 | Photoshop | 4 |
 | 11 | Cursor | 4 |
 | 12 | Semrush | 4 |
@@ -7996,7 +7996,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/sharpyinc/status/2124814436334739858
 - **Victim(s):** The "Wait, Let Me Give You Some Context" Prompt
 - **Killer product:** Sharpy
-- **Metrics:** 10 likes · 3 reposts · 6 replies · 1,661 views
+- **Metrics:** 10 likes · 3 reposts · 6 replies · 1,671 views
 - **Image:** https://pbs.twimg.com/amplify_video_thumb/2124812716623949824/img/WeRqbDlBjyRS5--T.jpg
 - **Verification:** confirmed (high confidence): The @sharpyinc brand account (bio 'A to-do list that knows what you need to do', links getsharpy.com) demos Sharpy, a Mac app that remembers what you have going on so agents no longer need context pasted in. getsharpy.com is live ('Sharpy: AI to-do list and day planner for Mac', free in early access), and the replies react to the context feature. Evidence: https://getsharpy.com/
 
@@ -8013,7 +8013,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/meetJdoe/status/2124880660967944304
 - **Victim(s):** AI Note-Takers
 - **Killer product:** J.Doe
-- **Metrics:** 8 likes · 1 reposts · 3 replies · 109 views
+- **Metrics:** 8 likes · 1 reposts · 3 replies · 112 views
 - **Image:** https://pbs.twimg.com/amplify_video_thumb/2124791707812433920/img/kNpf6KJqAEyFqEhg.jpg
 - **Verification:** confirmed (high confidence): The @meetJdoe brand account (bio links myjdoe.com) demos J.Doe, a personal agent that checks a call and voice memo against your Gmail, Drive and contracts and hands back finished review notes rather than a summary. myjdoe.com is live ('J.Doe | Next-Generation Personal Intelligence', invite-only private beta). Evidence: https://myjdoe.com/
 
@@ -8038,7 +8038,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/_biggids/status/2124901147676758452
 - **Victim(s):** Manual Lead Scoring
 - **Killer product:** ICP & TAM Research Engine
-- **Metrics:** 14 likes · 4 reposts · 10 replies · 409 views
+- **Metrics:** 14 likes · 4 reposts · 10 replies · 414 views
 - **Image:** https://pbs.twimg.com/amplify_video_thumb/2124900378525278208/img/vO2ZrZ0upifsxJpq.jpg
 - **Verification:** confirmed (medium confidence): Big Gids (@_biggids, growth) shares the repo for his ICP and TAM research engine for payment companies, built on Google Sheets and n8n to score companies against an ICP, detect duplicates and log failures (described in his quoted thread, 2124789830739427723). In the replies he calls it 'a gtm tool' and a 'side project', so it's a solo build rather than a company, and confidence is medium. Evidence: https://x.com/_biggids/status/2124789830739427723
 
@@ -8053,7 +8053,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/juampitech/status/2124908434009260375
 - **Victim(s):** Recruiting Agencies
 - **Killer product:** Firecrawl Recruiting Tools
-- **Metrics:** 490 likes · 14 reposts · 25 replies · 66,473 views
+- **Metrics:** 490 likes · 14 reposts · 25 replies · 66,519 views
 - **Image:** none
 - **Verification:** confirmed (high confidence): Juampi (@juampitech, bio 'Growth @firecrawl') quotes Firecrawl's own launch of recruiting tools for ChatGPT and Claude: search 250M+ candidates across 26M+ companies and write outreach from what each one posts, '88% cheaper than Clay at scale'. The brand post makes no kill claim, so his quote is the original claim. In the replies he answers a recruitment-agency owner with 'ofc not all agencies are killed, good ones remain. I encourage you try our product'. The linked page alexandria.firecrawl.dev/go/recruiting is live. Evidence: https://alexandria.firecrawl.dev/go/recruiting
 
@@ -8085,7 +8085,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/shipper_now/status/2125144911150567516
 - **Victim(s):** Agentic AI
 - **Killer product:** Shipper
-- **Metrics:** 154 likes · 14 reposts · 8 replies · 44,537 views
+- **Metrics:** 154 likes · 14 reposts · 8 replies · 45,163 views
 - **Image:** https://pbs.twimg.com/amplify_video_thumb/2125144802228658176/img/o7zn1ugINrVfbzKp.jpg
 - **Verification:** confirmed (high confidence): The @shipper_now brand account (links shipper.now) posts another round of its 'BREAKING: Today, we killed…' series, claiming a Mac one-shot a 14-hour workday in 182 seconds with Shipper. A new post, not a repost: earlier Agentic AI cases (2117242176799412454, 2120473891999281284) have different text and video. Evidence: https://shipper.now/
 
@@ -8102,7 +8102,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/bradydonut/status/2125144995560833412
 - **Victim(s):** Impermanent Loss
 - **Killer product:** HawkFi
-- **Metrics:** 125 likes · 12 reposts · 11 replies · 6,752 views
+- **Metrics:** 125 likes · 12 reposts · 11 replies · 6,783 views
 - **Image:** https://pbs.twimg.com/media/HX4HmENaEAA44hI.png
 - **Verification:** confirmed (high confidence): Bradydonut (bio 'Building @hawkfi_', links hawkfi.ag) says HawkFi killed impermanent loss for DLMM liquidity pools, with a thread on rebalancing and reshaping liquidity. Replies from LPs argue the mechanics (rebalancing books the loss) but treat HawkFi as the product making the claim. Evidence: https://x.com/bradydonut/status/2125144998429720740
 
@@ -8117,7 +8117,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/tere_labs/status/2125255176030150985
 - **Victim(s):** Google Workspace
 - **Killer product:** Invoicity
-- **Metrics:** 9 likes · 2 reposts · 4 replies · 520 views
+- **Metrics:** 9 likes · 2 reposts · 4 replies · 523 views
 - **Image:** https://pbs.twimg.com/amplify_video_thumb/2125254273281794048/img/hfmWYv9hf26u_M_M.jpg
 - **Verification:** corrected (high confidence): The @tere_labs account (bio 'for builders by builders', team @m9ter1a and @hug0_plat) introduces Invoicity, a free private finance AI assistant with a spreadsheet workspace that runs on your own hardware. The post says 'Google Workplace'; it means Google Workspace, so the victim is normalized. invoicity.org is live ('Invoicity — Your private AI finance assistant'). Evidence: https://invoicity.org/
 
@@ -8134,7 +8134,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/popnow_ai/status/2125280625288716617
 - **Victim(s):** The Meter
 - **Killer product:** PopNow AI
-- **Metrics:** 2 likes · 1 reposts · 3 replies · 133 views
+- **Metrics:** 2 likes · 1 reposts · 3 replies · 136 views
 - **Image:** https://pbs.twimg.com/amplify_video_thumb/2125280546746163200/img/jWuFrXbSxF-0ThUj.jpg
 - **Verification:** confirmed (medium confidence): The @popnow_ai brand account (bio: AI studio with price protection, unlimited video and images, no subscription) says it killed the meter: unlimited Seedance 2.0 Mini, MiniMax H3 and Grok Imagine Video 1.5 for 7 days at $100 or 30 days at $500. It quotes co-founder @ZyonWang's post ('Every AI video platform is arguing about price per second… What's your markup on $0?'), so the victim is per-second metered pricing across AI video platforms. popnow.ai is live. The victim is a pricing model rather than a product, so confidence is medium. Evidence: https://x.com/ZyonWang/status/2125279803817570478
 
@@ -8158,7 +8158,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/noah_z_zhang/status/2125373978680148315
 - **Victim(s):** BrightLocal; Semrush
 - **Killer product:** SupaSEO
-- **Metrics:** 1 likes · 0 reposts · 0 replies · 187 views
+- **Metrics:** 1 likes · 0 reposts · 0 replies · 188 views
 - **Image:** https://pbs.twimg.com/amplify_video_thumb/2125371732198350849/img/WXQkoUcufU1S2Ljg.jpg
 - **Verification:** confirmed (high confidence): Noah Zixin Zhang (@noah_z_zhang, bio '18yo solo founder') pitches SupaSEO as a $99 pay-once alternative to BrightLocal and Semrush: local SEO, Google Maps and organic rank tracking, NAP citation audits and AI visibility, bring-your-own DataForSEO and AI keys. The post links Supaseo.dev, which is live ('SupaSEO — Google SEO, AI Visibility & Site Audit Workspace'). Evidence: https://supaseo.dev/
 
@@ -8183,7 +8183,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/karaninthewire/status/2125396963780870639
 - **Victim(s):** Google Flights
 - **Killer product:** Firecrawl Flight Tracking
-- **Metrics:** 232 likes · 8 reposts · 4 replies · 31,828 views
+- **Metrics:** 232 likes · 8 reposts · 4 replies · 31,846 views
 - **Image:** none
 - **Verification:** confirmed (high confidence): Karan Lokchandani (@karaninthewire, bio 'MTS @firecrawl') quotes Firecrawl's own launch of live flight tracking for agents (100,000+ flights a day, delays and cancellations at 3,900+ airports, ground stops and security lines, from ChatGPT or Claude via the Firecrawl plugin). The brand post makes no kill claim, so his quote is the original claim. The linked page alexandria.firecrawl.dev/go/flights is live ('Live flight tracking for your agents'). Evidence: https://x.com/firecrawl/status/2125270499835986006
 
@@ -8213,7 +8213,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/meetJdoe/status/2125613480028041725
 - **Victim(s):** The Prompt Box
 - **Killer product:** J.Doe
-- **Metrics:** 3 likes · 0 reposts · 0 replies · 72 views
+- **Metrics:** 3 likes · 0 reposts · 0 replies · 75 views
 - **Image:** https://pbs.twimg.com/amplify_video_thumb/2125550395145793536/img/bvW2FBviEfolsMuo.jpg
 - **Verification:** confirmed (high confidence): The @meetJdoe brand account (bio links myjdoe.com) follows its 'killed AI note-takers' post with a demo of J.Doe linking a six-week-old call to today's email and dropping a swipe-to-approve decision card, with no prompting. A new post with different text and video, not a repost of case 2124880660967944304. myjdoe.com is live. Evidence: https://myjdoe.com
 
@@ -8234,7 +8234,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/Shoply_ai/status/2125620813760242056
 - **Victim(s):** Muse; Bot; Dots
 - **Killer product:** Shoply
-- **Metrics:** 2 likes · 1 reposts · 1 replies · 70 views
+- **Metrics:** 2 likes · 1 reposts · 1 replies · 73 views
 - **Image:** https://pbs.twimg.com/amplify_video_thumb/2125619580995588096/img/HLa2wUhsfjpwop7J.jpg
 - **Verification:** confirmed (medium confidence): The @Shoply_ai brand account (bio links Shoply-ai.com) introduces Shoply, an agent team for Shopify stores, and its own thread follows with 'Beta is now open for everyone!' and a bug-report note. The victims are kept as written ('Muse, Bot, and Dots for e-commerce'); the post does not say which products those names refer to, hence medium confidence. shoply-ai.com is live ('The AI agent for your Shopify store'). Evidence: https://shoply-ai.com
 
@@ -8251,7 +8251,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/karaninthewire/status/2125639607656366526
 - **Victim(s):** Honey
 - **Killer product:** Firecrawl Deal Search
-- **Metrics:** 15 likes · 0 reposts · 0 replies · 2,421 views
+- **Metrics:** 15 likes · 0 reposts · 0 replies · 2,425 views
 - **Image:** none
 - **Verification:** confirmed (high confidence): Karan Lokchandani (@karaninthewire, MTS @firecrawl, also behind the Google Flights case) quotes the same Firecrawl Black Friday deal search launch and adds 'we don't even steal your affiliate links', a jab at the Honey coupon extension. A separate claim from Kris Oei's 'killed Amazon' quote of the same launch (different author and victim), so both are kept. alexandria.firecrawl.dev/go/deals is live. Evidence: https://alexandria.firecrawl.dev/go/deals
 
@@ -8266,7 +8266,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/kris_oei/status/2125640105260150947
 - **Victim(s):** Amazon
 - **Killer product:** Firecrawl Deal Search
-- **Metrics:** 526 likes · 6 reposts · 11 replies · 102,183 views
+- **Metrics:** 526 likes · 6 reposts · 11 replies · 102,259 views
 - **Image:** none
 - **Verification:** confirmed (high confidence): Kris Oei (@kris_oei, bio 'Member of technical staff @firecrawl') quotes Firecrawl's own launch of Black Friday deal search for agents (3M+ coupon codes tracked, codes for 30,000+ stores in one call, ads and deals from 9 deal sites, from ChatGPT or Claude via the Firecrawl plugin). The brand post makes no kill claim, so his quote is the original claim. The linked page alexandria.firecrawl.dev/go/deals is live ('Black Friday deal search for your agents'). Replies treat it as a product launch; one calls the headline clickbait. Evidence: https://x.com/firecrawl/status/2125635737974395122
 
@@ -8300,7 +8300,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/textbackdoor/status/2125673490405859680
 - **Victim(s):** Whatever You Used to Get Jobs
 - **Killer product:** Backdoor
-- **Metrics:** 34 likes · 5 reposts · 1 replies · 1,953 views
+- **Metrics:** 34 likes · 5 reposts · 1 replies · 1,987 views
 - **Image:** https://pbs.twimg.com/amplify_video_thumb/2125673091846336512/img/uXKbYxj46DvUVUZH.jpg
 - **Verification:** confirmed (high confidence): The @textbackdoor brand account (bio 'Fastest way to land interviews with your dream startups') launches a free tool: paste your LinkedIn and Backdoor finds growing startups that fit, the founder to write to and the email to send. The linked hiringrightnow.com is live and branded Backdoor ('Which startups would hire you? Free, from your LinkedIn'). Evidence: https://hiringrightnow.com
 
@@ -8353,7 +8353,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/UtsavPathak4/status/2126378629995405314
 - **Victim(s):** Model Aggregators; Higgsfield; Perplexity
 - **Killer product:** mindHub
-- **Metrics:** 4 likes · 1 reposts · 0 replies · 226 views
+- **Metrics:** 4 likes · 1 reposts · 0 replies · 238 views
 - **Image:** https://pbs.twimg.com/amplify_video_thumb/2126378293725138944/img/9-cu_QSvwxoLULeN.jpg
 - **Verification:** confirmed (high confidence): Utsav Pathak (@UtsavPathak4, bio 'Building mindHub') claims mindHub killed every model aggregator, including Higgsfield and Perplexity, by offering 35+ models (Seedance 2.5, Kling 4.0, 7 video and 8 image models) at 0 markup for life. The post's own link resolves to trymindhub.com, which is live ('Transform scattered thoughts into structured brilliance with AI-powered chats'). Evidence: https://www.trymindhub.com/
 
@@ -8390,7 +8390,7 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 - **Post:** https://x.com/whoisdivyam/status/2126882704549650516
 - **Victim(s):** Traditional Ad Creation
 - **Killer product:** Figcel
-- **Metrics:** 4 likes · 0 reposts · 1 replies · 301 views
+- **Metrics:** 5 likes · 0 reposts · 1 replies · 391 views
 - **Image:** https://pbs.twimg.com/amplify_video_thumb/2126881627292995584/img/lIfdMBIdAOIgCRqE.jpg
 - **Verification:** confirmed (high confidence): Divyam (@whoisdivyam, bio 'co-founder @getfigcel, Motion + static ads that works') says 'we just killed traditional way of creating ads': test hundreds of on-brand, editable creatives in minutes. The post links figcel.com, which is live ('Figcel: AI ads in your brand's look, from your store link'). It quotes his own earlier video post (2126715188414202119), which makes no kill claim, so this is the original kill post, not a repost. Evidence: https://figcel.com/
 
@@ -8400,3 +8400,56 @@ Months searched with zero kept: every month 2023-01 to 2025-05 except 2024-03 (2
 > everything is on brand, editable.
 >
 > try at https://t.co/PgiEyKvFmi 🚨🚨 https://t.co/oa54LsucL0 https://t.co/7iMtBu4luO
+
+### Case #0408 | 2026-11-29 | @shipper_now killed Agentic AI
+
+- **Date:** 2026-11-29T11:30:37.000Z
+- **Author:** Shipper (@shipper_now) ✓business
+- **Post:** https://x.com/shipper_now/status/2127002288237772861
+- **Victim(s):** Agentic AI
+- **Killer product:** Shipper
+- **Metrics:** 13 likes · 0 reposts · 1 replies · 5,165 views
+- **Image:** https://pbs.twimg.com/amplify_video_thumb/2127002133581193216/img/4RClpI7FBs8qkfDx.jpg
+- **Verification:** confirmed (high confidence): The @shipper_now brand account (bio 'Build your dream app/website by chatting with AI') posts another round of its 'BREAKING: Today, we killed…' series, claiming a Mac bought a $412,000 apartment in 183 seconds. A new post, not a repost: earlier Agentic AI cases (2117242176799412454, 2120473891999281284, 2125144911150567516) have different text. Note: two earlier posts in this series (2126307770916053043, 2125522558577783029) returned Not Found on 2026-11-30, so Shipper appears to delete older rounds. Evidence: https://x.com/shipper_now/status/2127002288237772861
+
+> 🚨 BREAKING: Today, we killed agentic AI.
+>
+> I just watched my Mac buy the $412,000 apartment I've rented for 6 years in 183 seconds. 12 months ago this was straight out of a sci-fi movie.
+>
+> This is fukcing insane. https://t.co/9QQq694ZaO
+
+### Case #0409 | 2026-11-29 | @himanswhho killed Reading
+
+- **Date:** 2026-11-29T17:14:12.000Z
+- **Author:** rudeTool (@himanswhho) ✓blue
+- **Post:** https://x.com/himanswhho/status/2127088750794826232
+- **Victim(s):** Reading
+- **Killer product:** Unfold
+- **Metrics:** 2 likes · 0 reposts · 1 replies · 95 views
+- **Image:** https://pbs.twimg.com/amplify_video_thumb/2127088298439188480/img/dDCyQfo9TO0c57q3.jpg
+- **Verification:** confirmed (medium confidence): rudeTool (@himanswhho, bio 'building' featurd.me, unfoldformac.com, getfiledial.com, pranamapp.in) posts 'reading is dead 🪦 introducing unfold': one click turns any article into a 1-minute film. A death-announcement launch rather than a literal 'we just killed', the same pattern as earlier 'X is dead, introducing Y' cases. The link resolves to unfoldformac.com ('Unfold for Mac – Turn any article into a 1-minute video'), which his bio lists as his own; a reply congratulates him on launching Unfold for Mac. Confidence medium because the kill is implied, not stated. Evidence: https://unfoldformac.com/
+
+> reading is dead 🪦
+>
+> introducing unfold. one click turns any article into a 1-minute film.
+>
+> download now on mac → https://t.co/dcYLzbmIFl https://t.co/xFtud7hzmo
+
+### Case #0410 | 2026-11-30 | @vagifsam killed Copy-Pasting Posts Into 12 Apps
+
+- **Date:** 2026-11-30T05:40:44.000Z
+- **Author:** Vagif Samandarov (@vagifsam) ✓blue
+- **Post:** https://x.com/vagifsam/status/2127276623804481721
+- **Victim(s):** Copy-Pasting Posts Into 12 Apps
+- **Killer product:** Orbypost
+- **Metrics:** 15 likes · 1 reposts · 7 replies · 63,805 views
+- **Image:** none
+- **Verification:** confirmed (high confidence): Vagif Samandarov (@vagifsam, bio 'I build tools for creators. Orbypost: Claude, ChatGPT or Cursor post to 12 social networks for you') says the step of copy-pasting AI-written posts into 12 apps 'is DEAD 💀 We KILLED it': Orbypost publishes, schedules and runs comment/DM automations across TikTok, IG, YouTube, X, LinkedIn and more from inside the chat. The post's link resolves to orbypost.com ('AI Social Media Scheduler: Post to 12 Networks'), and in the replies he adds 'Retired it for good' and 'That's why we stopped doing it by hand.' An original post, not a reply or repost. Evidence: https://orbypost.com/
+
+> YOOO! AI writes posts in 20 secs, then you waste 15 mins copy-pasting into 12 apps?? That step is DEAD 💀 We KILLED it.
+>
+> Orbypost = your AI publishes, schedules & runs comment/DM automations across TikTok, IG, YouTube, X, LinkedIn +7 more WITHOUT leaving the chat 🔥
+>
+> Live in Claude or ChatGPT?? This is the missing piece, fr.
+>
+> 7-day FREE trial → https://t.co/tqNHjlJCIq GO GO GO 👀

@@ -315,3 +315,6 @@
 2126378629995405314|Model Aggregators;Higgsfield;Perplexity|mindHub
 2126656822278844744|Scrolling for Content Ideas|MCP Ads
 2126882704549650516|Traditional Ad Creation|Figcel
+2127002288237772861|Agentic AI|Shipper
+2127088750794826232|Reading|Unfold
+2127276623804481721|Copy-Pasting Posts Into 12 Apps|Orbypost
