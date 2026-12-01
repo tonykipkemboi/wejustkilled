@@ -318,3 +318,7 @@
 2127002288237772861|Agentic AI|Shipper
 2127088750794826232|Reading|Unfold
 2127276623804481721|Copy-Pasting Posts Into 12 Apps|Orbypost
+2127508410404847770|OpusClip|Starwish
+2127552443261034706|SideShift|FindClout
+2127599875252682965|LinkedIn|JobChop
+2127655447821980134|The Most Annoying Part of Recreating Websites|Livery
